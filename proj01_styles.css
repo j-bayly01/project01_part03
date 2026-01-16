@@ -1,0 +1,134 @@
+/* This section deals with body style */
+    body {
+        background-color: white;
+        padding-top: 5%;
+    }
+
+/* This section deals with paragraph and header styles */
+    p {
+        color: black;
+        font-size: 15px;
+        font-family: 'courier';
+    }
+    h1 {
+        font-family: 'Courier';
+        font-size: 24px;
+        margin-bottom: 80pt;
+    }
+    h2 {
+        color: black;
+        font-size: 15px;
+        font-family: 'courier';
+    }
+    #nice{
+        color: white;
+        margin: auto;
+        width: max-content;
+        background-color:rgb(36, 84, 255);
+    }
+
+/* This section deals with detail drop downs */
+    summary {
+        width: 80%;
+        justify-self: center;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 0;
+        align-items: center;
+        cursor: pointer;
+        font-size: 15px;
+        font-family: 'courier';
+        font-weight: bold;
+        border-top: 0.5pt solid rgb(227, 217, 217)
+    }
+    summary::after {
+        content: "\2B9F";
+        transition: 0.2s;
+    }
+    details[open] > summary::after {
+        transition: 0.5s;
+        transform: rotate(-180deg);
+    }
+    summary::-webkit-details-marker {
+        display: none;
+    }
+    details > summary:hover {
+        transition: 0.3 linear;
+        opacity: 75%;
+    }    
+
+/* This section deals with divisions */
+    .main {
+        margin: auto;
+        padding: 2%;
+    }
+    .container {
+        display: flex;
+        background-color: white;
+    }
+    .container div {
+        background-color: white;
+        margin: auto;
+        padding: 10px;
+        color: black;
+        font-size: 15px;
+        font-family: 'courier';
+    }
+    .header {
+	    position: absolute;
+    }
+    .header.name {
+	    left: 1.2vw;
+        top: 1.2vw;
+    }
+    .header.index {
+	    right: 1.2vw;
+	    top: 1.2vw;
+    }
+    .info {
+	    display: none;
+	    position: fixed;
+	    color: black;
+	    font-size:1.08vw;
+	    letter-spacing: 0.02em;
+	    bottom: 1vw;
+	    right: 1.2vw;
+    }
+/* This section deals with image styles */
+    .pic_container {
+        display: flex;
+        background-color: white;
+    }
+
+    .big > img {
+        display: flex;
+        width: 100%;
+        height: auto;
+    }
+
+    .goober:hover {
+        transition: 0.3s linear;
+        opacity: 50%;
+    }
+    .grayscale {
+        filter: grayscale(100%);
+    }
+    .colorfilter:hover {
+        transition: 0.3s linear;
+        filter: grayscale(0%);
+    }
+    .rounded {
+        clip-path: circle(50%);
+    }
+    .icon {
+        width: 200px;
+        height: auto;
+        filter: grayscale(100%);
+        cursor: pointer;
+    }
+/* This is for link styles */
+a:hover {
+	color: rgb(36, 84, 255);
+	cursor: pointer;
+}
